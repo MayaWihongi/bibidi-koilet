@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Emo Era Pixel Game</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="ui">
+  <div id="title">My Chemical 2000's</div>
+    <div id="hud">
+      <span id="score">Score: 0</span>
+      <span id="lives">Lives: 3</span>
+    </div>
+  <div id="controls">Arrows: Move • Z: Jump • X: Dash/Attack • E: Interact</div>
+    
+  </div>
+
+  <!-- Accessible live region for announcements / interactions -->
+  <div id="a11y-announcer" aria-live="polite" style="position:fixed; left:-9999px; width:1px; height:1px; overflow:hidden;">&nbsp;</div>
+  
+  <!-- Title screen overlay with music selection -->
+  <div id="title-screen">
+    <div class="title-box">
+      <div class="big-title">My Chemical 2000's</div>
+      <div class="subtitle">A pixel emo runner</div>
+
+      
+
+      <div class="char-select">
+        <label><input type="radio" name="character" value="girl" checked> Girl</label>
+        <label><input type="radio" name="character" value="boy"> Boy</label>
+        <div class="char-note">Press C to cycle</div>
+      </div>
+
+      
+
+      <button id="start-button">Start Game</button>
+    </div>
+  </div>
+  <div id="container">
+    <canvas id="game"></canvas>
+  </div>
+  <!-- Poster reading overlay (hidden until opened) -->
+  <div id="poster-overlay" aria-hidden="true" aria-labelledby="poster-overlay-title" role="dialog">
+    <div id="poster-overlay-inner">
+      <h2 id="poster-overlay-title" class="sr-only">Poster Reader</h2>
+      <div id="poster-overlay-text"></div>
+      <div id="poster-overlay-actions">
+        <button id="poster-overlay-go-back">Go back</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/game.js"></script>
+</body>
+</html>
+git add index.html
+git commit -m "Add Index.html"
+git push <main></main>
+
+
+
+
